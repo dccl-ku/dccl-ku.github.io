@@ -1,1 +1,0 @@
-(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[322],{5639:(e,r,_)=>{Promise.resolve().then(_.t.bind(_,6481,23)),Promise.resolve().then(_.t.bind(_,8437,23))},6481:e=>{e.exports={areas:"research_areas__EtZni",area:"research_area__5GJ8D",topic:"research_topic__f2oeW"}}},e=>{e.O(0,[698,437,441,794,358],()=>e(e.s=5639)),_N_E=e.O()}]);
